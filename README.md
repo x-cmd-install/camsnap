@@ -48,12 +48,12 @@ Total: **8,855** lines of code across **72** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-06 | 3 | 6 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-06 | 6 | 16 | 0 | 0 | 0 | 17 |
-| last180d | 2026-06-08 | 11 | 30 | 0 | 0 | 0 | 49 |
-| 360d | 2025-12-10 | 12 | 31 | 0 | 3 | 0 | 63 |
-| last720d | 2024-12-15 | 13 | 31 | 0 | 3 | 0 | 93 |
+| 30d | 2026-11-06 | 1 | 2 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 3 | 6 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 6 | 16 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 11 | 30 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-11 | 12 | 31 | 0 | 3 | 0 | 0 |
+| last720d | 2024-12-16 | 13 | 31 | 0 | 3 | 0 | 93 |
 
 ## Release assets
 
@@ -67,6 +67,10 @@ Total: **8,855** lines of code across **72** files in the top 5 languages.
 | [camsnap_0.6.3_windows_arm64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_windows_arm64.zip) | 4.1 MiB | `native/win/arm64` |
 | [checksums.txt](https://github.com/steipete/camsnap/releases/download/v0.6.3/checksums.txt) | 594 B | `other` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/camsnap). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for camsnap lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `camsnap` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +80,4 @@ Install metadata for camsnap lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:50:14Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:43:26Z._
