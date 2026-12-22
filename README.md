@@ -14,12 +14,12 @@ x install camsnap
 
 ## Code insight
 
-Total: **8,855** lines of code across **72** files in the top 5 languages.
+Total: **8,313** lines of code across **71** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,875 | 204 | 796 | 66 |
-| ObjectiveC | 778 | 2 | 108 | 2 |
+| Go | 7,352 | 181 | 744 | 65 |
+| ObjectiveC | 759 | 2 | 106 | 2 |
 | Sh | 106 | 6 | 15 | 1 |
 | CHeader | 40 | 0 | 11 | 2 |
 | Makefile | 25 | 0 | 5 | 1 |
@@ -32,8 +32,8 @@ Total: **8,855** lines of code across **72** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.3` (2026-11-16)
-- **Last commit**: 2026-11-16
+- **Latest**: `v0.6.4` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,30 +42,30 @@ Total: **8,855** lines of code across **72** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 31 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 93
+- **Releases**: 14 · **Merged PRs**: 34 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 96
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 2 | 3 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-22 | 6 | 9 | 0 | 0 | 0 | 10 |
-| last180d | 2026-06-24 | 10 | 30 | 0 | 0 | 0 | 42 |
-| 360d | 2025-12-26 | 12 | 31 | 0 | 3 | 0 | 60 |
-| last720d | 2024-12-31 | 13 | 31 | 0 | 3 | 0 | 93 |
+| 30d | 2026-11-22 | 1 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-23 | 3 | 6 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-23 | 7 | 11 | 0 | 0 | 0 | 13 |
+| last180d | 2026-06-25 | 11 | 33 | 0 | 0 | 0 | 45 |
+| 360d | 2025-12-27 | 13 | 34 | 0 | 3 | 0 | 63 |
+| last720d | 2025-01-01 | 14 | 34 | 0 | 3 | 0 | 96 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [camsnap_0.6.3_darwin_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_darwin_amd64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [camsnap_0.6.3_darwin_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_darwin_arm64.tar.gz) | 4.2 MiB | `native/darwin/arm64` |
-| [camsnap_0.6.3_linux_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_linux_amd64.tar.gz) | 4.5 MiB | `native/linux/x64` |
-| [camsnap_0.6.3_linux_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_linux_arm64.tar.gz) | 4.0 MiB | `native/linux/arm64` |
-| [camsnap_0.6.3_windows_amd64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_windows_amd64.zip) | 4.6 MiB | `native/win/x64` |
-| [camsnap_0.6.3_windows_arm64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.3/camsnap_0.6.3_windows_arm64.zip) | 4.1 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/steipete/camsnap/releases/download/v0.6.3/checksums.txt) | 594 B | `other` |
+| [camsnap_0.6.4_darwin_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_darwin_amd64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [camsnap_0.6.4_darwin_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_darwin_arm64.tar.gz) | 4.2 MiB | `native/darwin/arm64` |
+| [camsnap_0.6.4_linux_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_linux_amd64.tar.gz) | 4.5 MiB | `native/linux/x64` |
+| [camsnap_0.6.4_linux_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_linux_arm64.tar.gz) | 4.0 MiB | `native/linux/arm64` |
+| [camsnap_0.6.4_windows_amd64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_windows_amd64.zip) | 4.6 MiB | `native/win/x64` |
+| [camsnap_0.6.4_windows_arm64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_windows_arm64.zip) | 4.1 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/steipete/camsnap/releases/download/v0.6.4/checksums.txt) | 594 B | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for camsnap lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:31:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:57Z._
