@@ -14,15 +14,15 @@ x install camsnap
 
 ## 代码洞察
 
-合计: **8,313** 行代码（覆盖前 5 种语言、共 **71** 个文件）。
+合计: **9,041** 行代码（覆盖前 5 种语言、共 **74** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 7,352 | 181 | 744 | 65 |
+| Go | 8,028 | 204 | 784 | 67 |
 | ObjectiveC | 759 | 2 | 106 | 2 |
 | Sh | 106 | 6 | 15 | 1 |
+| Svg | 52 | 0 | 0 | 2 |
 | CHeader | 40 | 0 | 11 | 2 |
-| Makefile | 25 | 0 | 5 | 1 |
 
 ## 源代码
 
@@ -32,8 +32,8 @@ x install camsnap
 
 ## 发布
 
-- **最新版本**: `v0.6.4` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.6.6` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 7 个
 
 ## 流行度
@@ -42,30 +42,34 @@ x install camsnap
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 34 · **开放 PR**: 0 · **已关闭 issue**: 3 · **开放 issue**: 0 · **提交数**: 96
+- **发布数**: 16 · **已合并 PR**: 40 · **开放 PR**: 0 · **已关闭 issue**: 3 · **开放 issue**: 0 · **提交数**: 102
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-23 | 3 | 6 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-23 | 7 | 11 | 0 | 0 | 0 | 13 |
-| last180d | 2026-06-25 | 11 | 33 | 0 | 0 | 0 | 45 |
-| 360d | 2025-12-27 | 13 | 34 | 0 | 3 | 0 | 63 |
-| last720d | 2025-01-01 | 14 | 34 | 0 | 3 | 0 | 96 |
+| 30d | 2026-11-23 | 3 | 9 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-24 | 5 | 11 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-24 | 7 | 17 | 0 | 0 | 0 | 19 |
+| last180d | 2026-06-26 | 13 | 39 | 0 | 0 | 0 | 51 |
+| 360d | 2025-12-28 | 15 | 40 | 0 | 3 | 0 | 69 |
+| last720d | 2025-01-02 | 16 | 40 | 0 | 3 | 0 | 102 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [camsnap_0.6.4_darwin_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_darwin_amd64.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [camsnap_0.6.4_darwin_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_darwin_arm64.tar.gz) | 4.2 MiB | `native/darwin/arm64` |
-| [camsnap_0.6.4_linux_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_linux_amd64.tar.gz) | 4.5 MiB | `native/linux/x64` |
-| [camsnap_0.6.4_linux_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_linux_arm64.tar.gz) | 4.0 MiB | `native/linux/arm64` |
-| [camsnap_0.6.4_windows_amd64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_windows_amd64.zip) | 4.6 MiB | `native/win/x64` |
-| [camsnap_0.6.4_windows_arm64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.4/camsnap_0.6.4_windows_arm64.zip) | 4.1 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/steipete/camsnap/releases/download/v0.6.4/checksums.txt) | 594 B | `other` |
+| [camsnap_0.6.6_darwin_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_darwin_amd64.tar.gz) | 4.8 MiB | `native/darwin/x64` |
+| [camsnap_0.6.6_darwin_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_darwin_arm64.tar.gz) | 4.3 MiB | `native/darwin/arm64` |
+| [camsnap_0.6.6_linux_amd64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_linux_amd64.tar.gz) | 4.6 MiB | `native/linux/x64` |
+| [camsnap_0.6.6_linux_arm64.tar.gz](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_linux_arm64.tar.gz) | 4.1 MiB | `native/linux/arm64` |
+| [camsnap_0.6.6_windows_amd64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_windows_amd64.zip) | 4.8 MiB | `native/win/x64` |
+| [camsnap_0.6.6_windows_arm64.zip](https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_windows_arm64.zip) | 4.2 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/steipete/camsnap/releases/download/v0.6.6/checksums.txt) | 594 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/camsnap) 上共有 **2** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
 
 ## 改进这些数据
 
@@ -76,4 +80,4 @@ camsnap 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:10:57Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:47:07Z._
