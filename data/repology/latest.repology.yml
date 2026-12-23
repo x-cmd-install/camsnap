@@ -2,8 +2,8 @@
   srcname: camsnap-bin
   binname: camsnap-bin
   visiblename: camsnap-bin
-  version: 0.6.3
-  origversion: 0.6.3-1
+  version: 0.6.4
+  origversion: 0.6.4-1
   status: newest
   summary: Capture snapshots and clips and run motion detection on RTSP/ONVIF cameras
   maintainers:
@@ -16,7 +16,7 @@
   visiblename: misc/camsnap
   version: 0.6.3
   origversion: 0.6.3_1
-  status: newest
+  status: outdated
   summary: CLI to access RTSP/ONVIF devices (e.g. IP cameras)
   maintainers:
     - yuri@freebsd.org
