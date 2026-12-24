@@ -1,9 +1,21 @@
-- repo: aur
+- repo: vaur
   srcname: camsnap-bin
   binname: camsnap-bin
   visiblename: camsnap-bin
   version: 0.6.4
   origversion: 0.6.4-1
+  status: outdated
+  summary: Capture snapshots and clips and run motion detection on RTSP/ONVIF cameras
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
+- repo: aur
+  srcname: camsnap-bin
+  binname: camsnap-bin
+  visiblename: camsnap-bin
+  version: 0.6.6
+  origversion: 0.6.6-1
   status: newest
   summary: Capture snapshots and clips and run motion detection on RTSP/ONVIF cameras
   maintainers:
@@ -14,8 +26,8 @@
   srcname: misc/camsnap
   binname: camsnap
   visiblename: misc/camsnap
-  version: 0.6.3
-  origversion: 0.6.3_1
+  version: 0.6.4
+  origversion: null
   status: outdated
   summary: CLI to access RTSP/ONVIF devices (e.g. IP cameras)
   maintainers:
