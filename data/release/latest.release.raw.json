@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5042142,
       "digest": "sha256:3f3101b28d889cfb458f763e2b5ec9ec9d9fed5cdd7e86541fa60b15fa5d9024",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-22T23:21:31Z",
       "updated_at": "2026-12-22T23:21:32Z",
       "browser_download_url": "https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_darwin_amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4504849,
       "digest": "sha256:c59ffac07e02606a3fe392ae023f8f18dedafb8b15ef1d18f59bf4f9a99fde4f",
-      "download_count": 1326,
+      "download_count": 1572,
       "created_at": "2026-12-22T23:21:33Z",
       "updated_at": "2026-12-22T23:21:34Z",
       "browser_download_url": "https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4819823,
       "digest": "sha256:79403eefefba2c8e90e15e02e374520c6dc9373ab392fd1a100ff4b28c470906",
-      "download_count": 899,
+      "download_count": 1091,
       "created_at": "2026-12-22T23:21:34Z",
       "updated_at": "2026-12-22T23:21:35Z",
       "browser_download_url": "https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_linux_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4344621,
       "digest": "sha256:1fb49c4adc5497a6fe7896e6aa0ecb661659b5aa2ebaf498739a63dc1ba8bbff",
-      "download_count": 726,
+      "download_count": 883,
       "created_at": "2026-12-22T23:21:36Z",
       "updated_at": "2026-12-22T23:21:37Z",
       "browser_download_url": "https://github.com/steipete/camsnap/releases/download/v0.6.6/camsnap_0.6.6_linux_arm64.tar.gz"
