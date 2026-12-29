@@ -48,12 +48,12 @@ Total: **9,041** lines of code across **74** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 9 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-29 | 4 | 11 | 0 | 0 | 0 | 11 |
-| 90d | 2026-09-29 | 7 | 17 | 0 | 0 | 0 | 16 |
-| last180d | 2026-07-01 | 13 | 37 | 0 | 0 | 0 | 49 |
-| 360d | 2026-01-02 | 15 | 40 | 0 | 3 | 0 | 68 |
-| last720d | 2025-01-07 | 16 | 40 | 0 | 3 | 0 | 102 |
+| 30d | 2026-11-29 | 3 | 9 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 4 | 11 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 7 | 16 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 13 | 37 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 15 | 40 | 0 | 3 | 0 | 0 |
+| last720d | 2025-01-08 | 16 | 40 | 0 | 3 | 0 | 102 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for camsnap lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:49:09Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:20:37Z._
