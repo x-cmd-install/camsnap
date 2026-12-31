@@ -14,9 +14,9 @@
   srcname: misc/camsnap
   binname: camsnap
   visiblename: misc/camsnap
-  version: 0.6.4
+  version: 0.6.6
   origversion: null
-  status: outdated
+  status: newest
   summary: CLI to access RTSP/ONVIF devices (e.g. IP cameras)
   maintainers:
     - yuri@freebsd.org
